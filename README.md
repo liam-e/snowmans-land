@@ -1,22 +1,38 @@
 # Snowman's Land
 
-Slide towards the flag, and try to collect all the snowflakes along the way!
+A puzzle game on ice. Once the snowman starts to slide, it doesn't stop until it hits a wall. Find a way to stop at the
+flag, and collect the snowflakes on the way.
 
-This game was originally written in Processing and was ported to p5.js.
+![Level 5: a snowman on a sheet of ice with walls, pools of water, three snowflakes and a flag](screenshot.png)
 
-## Installation
+It has seven levels. It was first written in Processing, then ported to [p5.js](https://p5js.org/).
 
-Navigate to the `public_html/snowmans-land` directory, and run:
+## Play
+
+You need Python 3, or any other web server.
 
 ```sh
+git clone https://github.com/liam-e/snowmans-land.git
+cd snowmans-land/public_html/snowmans-land
 python3 -m http.server 8080
 ```
 
-Then open http://localhost:8080 in a web browser.
+Then open http://localhost:8080.
 
-## To-do
+| Key | What it does |
+| --- | --- |
+| Arrow keys | Slide |
+| R | Start the level again |
+| Enter | Start the game, or go to the next level |
 
-- [ ] Fix graphics sizing
-- [ ] Fix "same velocity after falling in pond" bug
-- [ ] Add 4-block sprite case
-- [ ] Level generator
+Sliding past the flag doesn't count: the snowman has to stop on it. Falling into water starts the level again.
+
+## Layout
+
+- `public_html/snowmans-land/`: the game. The levels are in `res/json/levels.json`.
+- `processing/`: the original version
+
+## Ideas
+
+- Fit the game to the size of the window
+- Generate levels

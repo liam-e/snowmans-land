@@ -143,6 +143,7 @@ function loadLevel(numberOfResets, snowflakes) { // int numberOfResets, ArrayLis
 	start = json_level["start"];
 	let pathLength = json_level["path-length"]; // int
 
+	keyCode = 0; // Forget the last arrow key, or the new player would slide off by itself.
 	level = new Level(grid, 1, path, pathLength, numberOfResets, snowflakes);
 	player = new Player(start[0], start[1]);
 
